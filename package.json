@@ -1,6 +1,9 @@
 {
   "type": "module",
   "scripts": {
-    "test:admin": "node --test admin/admin.logic.test.mjs tests/admin-auth.test.mjs tests/bank-transfer-flow.test.mjs"
+    "test:admin": "node --test admin/admin.logic.test.mjs tests/admin-auth.test.mjs tests/bank-transfer-flow.test.mjs",
+    "test:studio": "node --test tests/ff-studio-pack.test.mjs",
+    "studio:ff:prepare": "node scripts/prepare-ff-studio.mjs",
+    "studio:ff": "node scripts/ff-studio.mjs"
   }
 }

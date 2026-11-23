@@ -1,0 +1,18 @@
+{
+  "_about": "Family Frequencies Make workspace for Waveform Office. Brand source: brand/tokens.css and the approved 20 June 2026 identity. Templates are historic draft examples, not upcoming events.",
+  "name": "Family Frequencies Studio",
+  "fonts": ["Barlow Condensed"],
+  "textColours": [["Navy", "#1A2B40"], ["Cream", "#FAF0E0"], ["Gold", "#F0B840"], ["Rose", "#E88070"]],
+  "backgroundColours": [["Cream", "#FAF0E0"], ["Navy", "#1A2B40"], ["Gold", "#F0B840"], ["Rose", "#E88070"]],
+  "artFolders": [{"id": "wordmarks", "label": "FF logos"}, {"id": "event-art", "label": "Event artwork"}],
+  "stylesheet": "brand.css",
+  "glyphs": "assets/glyphs.json",
+  "formats": ["4x5", "9x16"],
+  "defaults": {"fontFamily": "Barlow Condensed", "ink": "#1A2B40", "lightInk": "#FAF0E0", "background": "#FAF0E0"},
+  "textPresets": {
+    "headline": {"text": "Event headline", "fontFamily": "Barlow Condensed", "fontSize": 112, "fontWeight": 800, "lineHeight": 0.9, "width": 900},
+    "support": {"text": "The useful details", "fontFamily": "Barlow Condensed", "fontSize": 46, "fontWeight": 500, "lineHeight": 1.15, "width": 820},
+    "hand": {"text": "A little extra", "fontFamily": "Barlow Condensed", "fontSize": 56, "fontWeight": 600, "lineHeight": 1.1, "width": 740},
+    "label": {"text": "EVENT DETAILS", "fontFamily": "Barlow Condensed", "fontSize": 30, "fontWeight": 700, "lineHeight": 1.1, "width": 720}
+  }
+}

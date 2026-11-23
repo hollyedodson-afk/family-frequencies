@@ -36,6 +36,14 @@ Ticketing currently uses manual bank transfer reservations. `/api/checkout` rese
 
 Stripe keys remain optional for a later card-payment phase.
 
+## Waveform Office pilot
+
+The FF pilot combines a business-specific Make workspace, Office Social, website/event management and the existing ticketing backend. Its first local milestone is the FF creative workspace; the full Office connection follows the shared hosted Office groundwork.
+
+FF's Studio pack is under `studio/`. It uses the current shared Studio engine with an explicit external workspace rather than a copy of the editor per brand. See `studio/README.md` for preparation, launch, asset provenance and editable templates. Saved work and exports live in the ignored `.local/ff-studio/` directory; they are not production assets until reviewed and deliberately transferred.
+
+Run `npm run test:studio` for pack/preparation contracts and `npm run test:admin` for the existing ticketing contracts. The pilot design and milestone plan are in `docs/superpowers/specs/2026-11-23-ff-office-pilot-design.md` and `docs/superpowers/plans/2026-11-23-ff-office-pilot.md`.
+
 ## Still To Connect
 
 - Mailing-list provider and form endpoint
