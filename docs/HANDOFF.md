@@ -28,7 +28,7 @@ Milestone 2: connect the FF workspace through Office's per-business Studio routi
 
 ## FF as the test business for Office setup (23 Nov, Holly)
 
-Holly wants FF run through the whole new-business journey (sign-up → intake → brand → Google → Office builds it → first day), with her as the client, so it becomes the repeatable process for later clients. Use the Homebase setup-script groundwork (`homebase/docs/plans/2026-11-23-setup-script-groundwork.md`: `office:new-business` plus Sheets built from code, D6/D7). Don't use a separate FF copy or copied blank Sheets. An intake step goes inside Office (from the Business map questions), with the public version in set-up screen C. The handoff went to the "Waveform plan page and conductor" session, because the groundwork session was closed. Proposal mock-up: `/tmp/office-onboarding-journey.html` (not in git; it won't survive a restart).
+Holly wants FF run through the whole new-business journey (sign-up → intake → brand → Google → Office builds it → first day), with her as the client, so it becomes the repeatable process for later clients. Use the Homebase setup-script groundwork (`homebase/docs/plans/2026-11-23-setup-script-groundwork.md`: `office:new-business` plus Sheets built from code, D6/D7). Don't use a separate FF copy or copied blank Sheets. An intake step goes inside Office (from the Business map questions), with the public version in set-up screen C. The handoff went to the "Waveform plan page and conductor" session, because the groundwork session was closed. Proposal mock-up: `docs/superpowers/specs/2026-11-23-office-onboarding-journey.html` (drawn before rows 404–411; where they differ, the decisions win).
 
 ## Next session: FF client trial (handover, 23 Nov)
 

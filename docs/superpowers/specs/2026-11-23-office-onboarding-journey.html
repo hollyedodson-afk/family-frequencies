@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New business in Waveform Office — journey (proposal)</title>
+<style>
+:root{--paper:#F5F1E8;--card:#fff;--fill:#EDE8DF;--border:#E5E0D9;--ink:#0F1F2A;--muted:#4A535A;--accent:#2E5E66;--today:#E2EAE6;--needs:#F7E7D8;--ok:#286334;--okt:#DDEBDF;--warn:#75491B}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 -apple-system,system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:var(--ink);color:var(--paper);padding:28px 32px}header h1{margin:0 0 4px;font-size:24px}header p{margin:0;color:#B9B3AA}
+main{max-width:1180px;margin:0 auto;padding:24px 32px 48px}
+.tag{display:inline-block;background:var(--needs);color:var(--warn);font-weight:600;font-size:12px;padding:2px 8px;border-radius:99px;margin-left:8px}
+.lanes{display:grid;grid-template-columns:150px repeat(6,1fr);gap:8px;align-items:stretch}
+.h{font-weight:700;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding:6px 4px}
+.lab{font-weight:700;padding:12px 8px;display:flex;align-items:center}
+.c{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:13.5px}
+.c b{display:block;margin-bottom:3px}
+.auto{background:var(--today)}.human{background:var(--needs)}.gap{background:var(--fill);color:var(--muted);border-style:dashed}
+.key{display:flex;gap:16px;margin:18px 0 26px;font-size:13px;flex-wrap:wrap}.key span{display:flex;gap:6px;align-items:center}.key i{width:14px;height:14px;border-radius:4px;border:1px solid var(--border);display:inline-block}
+h2{font-size:18px;margin:34px 0 10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.box h3{margin:0 0 8px;font-size:15px}.box ul{margin:0;padding-left:18px}.box li{margin:3px 0}
+code{background:var(--fill);padding:1px 5px;border-radius:4px;font-size:12.5px}
+ol li{margin:5px 0}
+.chk{list-style:none;padding:0}.chk li:before{content:"☐ ";color:var(--accent)}
+@media(max-width:900px){.lanes{grid-template-columns:1fr}.lanes .h{display:none}.grid2{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>A new business joins Waveform Office <span class="tag">Proposal — not approved</span></h1>
+<p>Start to finish, trialled on Family Frequencies with Holly as the client. 23 Nov 2026.</p></header>
+<main>
+<div class="key"><span><i style="background:var(--today)"></i>Office does it (script now, sign-up screen later)</span><span><i style="background:var(--needs)"></i>A person has to do it</span><span><i style="background:var(--fill);border-style:dashed"></i>Not built yet — FF trial marks it</span></div>
+
+<div class="lanes">
+<div></div><div class="h">1 · Sign up</div><div class="h">2 · About you</div><div class="h">3 · Brand</div><div class="h">4 · Connect</div><div class="h">5 · Office builds it</div><div class="h">6 · First day</div>
+
+<div class="lab">Client sees</div>
+<div class="c human"><b>Invite link</b>From Holly (invite-only). Later: an ad → sign-up page → pay.</div>
+<div class="c gap"><b>Short form</b>Business name, people, which parts they want, channels.</div>
+<div class="c gap"><b>Upload brand</b>Logo, colours, fonts, artwork.</div>
+<div class="c human"><b>Google call</b>~25 min with Holly: their own Google keys. Facebook / Postiz connect.</div>
+<div class="c auto"><b>Nothing to do</b>Their Sheets appear in their own Drive.</div>
+<div class="c auto"><b>Office opens</b>Their name and logo, sample content clearly marked, a checklist of what's left.</div>
+
+<div class="lab">Office does</div>
+<div class="c auto"><b>Business row</b><code>office:new-business</code> creates it in the database. <i>Exists.</i></div>
+<div class="c auto"><b>Saves answers</b>Answers set which parts are on.</div>
+<div class="c gap"><b>Brand pack</b>Turns uploads into their Make/Studio workspace (FF built by hand today).</div>
+<div class="c auto"><b>Stores keys</b>In Waveform's database only.</div>
+<div class="c auto"><b>Seeds from code</b>Content Calendar, CRM, Invoices tabs and headings, Office state tab. Channel ids read from Postiz.</div>
+<div class="c auto"><b>Checks</b>No Hag/Holly words, their brand everywhere, every Sheet reachable.</div>
+
+<div class="lab">Holly does</div>
+<div class="c human">Sends the invite. CRM deal + "New client setup" job.</div>
+<div class="c">—</div>
+<div class="c human">Checks the brand pack looks right.</div>
+<div class="c human">Runs the Google call.</div>
+<div class="c">—</div>
+<div class="c human">Short tour. Books feedback.</div>
+</div>
+
+<h2>What gets built vs what gets copied</h2>
+<div class="grid2">
+<div class="box"><h3>Built by code (no copying)</h3><ul>
+<li>The business itself (database row, parts on/off)</li>
+<li>Social: Content Calendar tabs</li><li>Clients: CRM tabs</li><li>Money: Invoices + Settings tab</li>
+<li>Postiz channels (read from their account)</li><li>Starter checklist, ticked as things connect</li></ul></div>
+<div class="box"><h3>Files that stay files</h3><ul>
+<li>Make: the brand pack (logo, fonts, colours, templates) — FF's is the model</li>
+<li>Not built for clients yet: Projects, Website & events (FF ticketing plugs in here)</li></ul></div>
+</div>
+
+<h2>The setup skill's checklist (until there's a sign-up screen)</h2>
+<div class="grid2">
+<div class="box"><h3>People steps only</h3><ul class="chk">
+<li>Agreement signed</li><li>Brand files received and pack checked</li><li>Google call done, keys saved</li><li>Facebook Page access + Postiz connected</li><li>Tour done, feedback booked</li></ul></div>
+<div class="box"><h3>Everything else is one command</h3>
+<p><code>office:new-business --parts social,money --sheets create</code></p>
+<p style="color:var(--muted);margin:0">The skill runs it, then the checks, and ticks the list. No settings typed by hand, no blank Sheets copied.</p></div>
+</div>
+
+<h2>Order</h2>
+<ol>
+<li>Extend <code>office:new-business</code>: parts + create Sheets from code.</li>
+<li>Run FF through it (Holly as the client); note every snag.</li>
+<li>Hosting steps 7–8: keys screen, Office on Vercel.</li>
+<li>Checklist moves into Office's first-day screen.</li>
+<li>Self sign-up from ads, once billing exists.</li>
+</ol>
+<p style="color:var(--muted)">Can't be automatic while each client brings their own Google keys. That stays a ~25-minute assisted step unless Waveform later gets its own Google app verified (security assessment, yearly cost).</p>
+</main></body></html>
