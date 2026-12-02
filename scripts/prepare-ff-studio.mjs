@@ -13,6 +13,13 @@ const logos = [
   'ff-swell-brand.svg', 'ff-swell-event.svg', 'ff-swell-navy.svg', 'ff-swell-white.svg',
 ];
 
+// Event artwork used by the Daylight Disco post templates. Sponsor logos belong to that one event.
+const art = [
+  ['event-art', 'front-pack-daddys-web.png'],
+  ['graphics', 'star-blue.png'], ['graphics', 'star-orange.png'], ['graphics', 'note-1.png'], ['graphics', 'note-2.png'],
+  ['sponsors', 'sponsor-good-buzz.png'], ['sponsors', 'sponsor-petite-eats.png'], ['sponsors', 'sponsor-huffer.png'], ['sponsors', 'petite-eats-logo.png'],
+];
+
 const within = (parent, candidate) => {
   const relative = path.relative(parent, candidate);
   return relative === '' || (!relative.startsWith(`..${path.sep}`) && relative !== '..' && !path.isAbsolute(relative));
@@ -56,6 +63,7 @@ export async function prepareWorkspace({ output = path.join(repoRoot, '.local', 
     ['studio/brand.json', 'brand.json'], ['studio/brand.css', 'brand.css'],
     ['studio/templates.js', 'templates.js'], ['studio/glyphs.json', 'assets/glyphs.json'],
     ['assets/daylight-disco-reference.png', 'assets/event-art/daylight-disco-reference.png'],
+    ...art.map(([folder, name]) => [`studio/art/${folder}/${name}`, `assets/${folder}/${name}`]),
     ...logos.map((name) => [`brand/logo/${name}`, `assets/wordmarks/${name}`]),
     ...fonts.map((weight) => [`studio/fonts/BarlowCondensed-${weight}.ttf`, `assets/fonts/BarlowCondensed-${weight}.ttf`]),
     ['studio/fonts/OFL.txt', 'assets/fonts/OFL.txt'], ['studio/fonts/SOURCES.json', 'assets/fonts/SOURCES.json'],
@@ -83,7 +91,7 @@ export async function prepareWorkspace({ output = path.join(repoRoot, '.local', 
     }
   }
 
-  const directories = ['assets', 'assets/fonts', 'assets/wordmarks', 'assets/event-art', 'designs', 'library', 'exports'];
+  const directories = ['assets', 'assets/fonts', 'assets/wordmarks', 'assets/event-art', 'assets/graphics', 'assets/sponsors', 'designs', 'library', 'exports'];
   for (const directory of directories) await assertDirectory(path.join(target, directory));
   for (const [, to] of copies) {
     const stat = await info(path.join(target, to));
