@@ -1,5 +1,26 @@
 # Family Frequencies — handoff
 
+## Colleague go-live (3 Dec 2026, Claude Code) — read this first
+
+Holly wants a colleague to run FF: all admin (events, tickets) plus making and scheduling posts.
+
+**Live now**
+- **Database moved to the NUC.** FF's own Supabase stack: NUC `~/projects/ff-supabase` (Compose project `ff-supabase`, containers `ff-supabase-*`, gateway loopback 8100, only db/auth/rest/meta/studio running; tally's `supabase-*` stack untouched). Public at `https://ff-db.waveform.co.nz` through the `nuc-office` Cloudflare tunnel; only `/auth/v1/` and `/rest/v1/` are routed, everything else 404 (dashboard not exposed). Schema: `supabase/schema-2026-12-03.sql` (the repo never had the base ff_events migration). Data copied: 2 events, 2 admins (ff_admins + their auth logins with existing password hashes), 0 tickets. Fresh JWT/anon/service keys live only in the NUC `.env` and Vercel.
+- **Vercel production** `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` now point at the NUC; redeployed; `/api/admin-config` returns ff-db; /events shows Daylight Disco with no console errors. Preview env no longer has the service key.
+- **Hosted project "knitwise"** (old FF DB) is running again only as a rollback; pause it once Holly confirms admin sign-in on the new DB, so Hag & Co. gets the hosted slot. `read-family-budget` was paused on 3 Dec (Holly's OK).
+- **FF Studio** on the NUC: container `ff-studio` (image hag-studio:3, engine worktree `~/projects/ff-studio-engine` on hag-studio branch `codex/ff-studio-workspace`, workspace `~/projects/ff-studio-workspace`, port 8753). `https://ff-studio.waveform.co.nz` behind Cloudflare Access (email code; policy "FF team"), also tailnet `:8753`. Hag Studio untouched.
+- **Templates:** all Claude Design posts rebuilt as 19 editable templates (commit b38a36b). Known gaps: stamp ring text (Fabric can't do text on a path), no arrow glyph, static decorations. To refresh the NUC copy: `node scripts/prepare-ff-studio.mjs --output <tmp>` then rsync into `nuc:projects/ff-studio-workspace/` (no --delete) and `docker restart ff-studio`.
+- **Postiz** moved to `https://social.waveform.co.nz` (Access app "Social (Postiz)"; `/uploads` bypass so Meta can fetch images). Backup 20261202T210848Z first. Hag queue (24 posts) and channels intact; Homebase still uses the tailnet :8443 API with its key (checked 200). Detail in the Postiz OPERATIONS.md.
+
+**Waiting on Holly**
+1. Sign in at familyfrequencies.com/admin once to confirm the moved login works; then pause hosted "knitwise".
+2. Colleague's email: add to `ff_admins` (NUC), Vercel `FF_ADMIN_EMAILS`, both Access policies (FF team, Social team), then they set a password (admin has no sign-up; create the auth user with Holly present or send a reset — NOTE: FF's NUC auth has no SMTP yet, so reset emails won't send).
+3. FF space in Postiz: briefly set DISABLE_REGISTRATION=false, Holly registers FF's org with her own password, set it back. Then invite the colleague to that org only.
+4. Meta developer settings: add `https://social.waveform.co.nz` redirect URIs, then connect FF's Instagram/Facebook to the FF org.
+5. Colleague how-to (not written yet).
+
+**Not checked:** a ticket reservation → paid run on the new DB; buyer emails (Resend).
+
 Updated 23 Nov 2026 (Claude Code, taking over from Codex).
 
 ## Office pilot, milestone 1: FF Make workspace — done locally
