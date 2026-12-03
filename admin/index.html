@@ -44,7 +44,7 @@
       <nav class="tabs tool-list" aria-label="Admin sections">
         <button class="tab is-active" type="button" data-tab="events"><span>Events</span><small>Calendar + pages</small></button>
         <button class="tab" type="button" data-tab="attendees"><span>Attendees</span><small>Tickets + payments</small></button>
-        <button class="tab" type="button" data-tab="scheduling"><span>Scheduling</span><small>Social queue</small></button>
+        <button class="tab" type="button" data-tab="scheduling"><span>Social</span><small>Make and schedule</small></button>
         <button class="tab" type="button" data-tab="stats"><span>Stats</span><small>Audience</small></button>
       </nav>
       <button id="btn-logout" class="btn btn-ghost" type="button">Sign out</button>
@@ -187,22 +187,30 @@
       </div>
     </section>
 
-    <section id="tab-scheduling" class="workspace workspace-fill" hidden>
+    <section id="tab-scheduling" class="workspace" hidden>
       <div class="workspace-header">
         <div>
           <p class="eyebrow">Publishing</p>
-          <h2>Scheduling</h2>
+          <h2>Social posts</h2>
         </div>
-        <a class="btn btn-secondary" href="/social-scheduler/ui" target="_blank" rel="noopener">Open full screen</a>
       </div>
-      <section class="panel scheduler-panel">
-        <iframe
-          class="scheduler-frame"
-          title="Family Frequencies social scheduler"
-          src="/social-scheduler/ui"
-          loading="lazy"
-        ></iframe>
-      </section>
+      <div class="publish-grid">
+        <section class="panel">
+          <div class="panel-head"><h3>1. Make a post</h3></div>
+          <div class="publish-body">
+            <p>FF Studio has every FF post design ready to edit. Pick a template, change the event details and artwork, then export the image.</p>
+            <a class="btn btn-primary" href="https://ff-studio.waveform.co.nz" target="_blank" rel="noopener">Open FF Studio</a>
+          </div>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><h3>2. Schedule it</h3></div>
+          <div class="publish-body">
+            <p>Upload the exported image to Postiz, write the caption and pick the day and time. It posts to FF's Instagram and Facebook for you.</p>
+            <a class="btn btn-primary" href="https://social.waveform.co.nz" target="_blank" rel="noopener">Open Postiz</a>
+          </div>
+        </section>
+      </div>
+      <p class="hint">Both ask for a code sent to your email the first time you open them on a device.</p>
     </section>
 
     <section id="tab-stats" class="workspace" hidden>

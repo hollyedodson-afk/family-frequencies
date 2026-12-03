@@ -448,18 +448,9 @@ input:focus, textarea:focus, select:focus {
   font-size: 12px;
 }
 
-.scheduler-panel {
-  overflow: hidden;
-}
-
-.scheduler-frame {
-  display: block;
-  width: 100%;
-  height: min(980px, calc(100dvh - 148px));
-  min-height: 720px;
-  border: 0;
-  background: var(--cream);
-}
+.publish-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 14px; }
+.publish-body { display: grid; gap: 14px; justify-items: start; padding: 18px; }
+.publish-body p { margin: 0; line-height: 1.5; }
 
 @media (max-width: 860px) {
   .dashboard { display: block; }
@@ -484,5 +475,5 @@ input:focus, textarea:focus, select:focus {
   .workspace-header { align-items: start; flex-direction: column; }
   .event-row { grid-template-columns: 1fr; }
   .event-actions { justify-content: flex-start; }
-  .scheduler-frame { min-height: 760px; height: 760px; }
+  .publish-grid { grid-template-columns: 1fr; }
 }
