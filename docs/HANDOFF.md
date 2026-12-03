@@ -18,7 +18,7 @@ Holly wants a colleague to run FF: all admin (events, tickets) plus making and s
 1. Done 3 Dec: Holly set a new password with `ssh -t nuc /home/user/projects/ff-supabase/set-ff-password.sh <email>` (typed by her, never seen by agents) and signed in. Use the same script for the colleague's first password.
 2. Colleague's email: add to `ff_admins` (NUC), Vercel `FF_ADMIN_EMAILS`, both Access policies (FF team, Social team), then they set a password (admin has no sign-up; create the auth user with Holly present or send a reset — NOTE: FF's NUC auth has no SMTP yet, so reset emails won't send).
 3. Done 3 Dec: FF's Postiz org "Family Frequencies" (account hello@familyfrequencies.com, Holly's password); sign-up closed again. Invite the colleague to that org only.
-4. Meta developer settings: add `https://social.waveform.co.nz` redirect URIs, then connect FF's Instagram/Facebook to the FF org.
+4. Done 3 Dec: Meta app redirect URIs for social.waveform.co.nz added; FF Facebook (Family Frequencies NZ) and Instagram connected in FF's Postiz org; Hag's channels unaffected. FF page had to be ticked in Facebook → Business integrations first.
 5. Colleague how-to (not written yet).
 
 **Not checked:** a ticket reservation → paid run on the new DB; buyer emails (Resend).
