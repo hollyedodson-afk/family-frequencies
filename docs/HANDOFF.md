@@ -12,10 +12,12 @@ Holly wants a colleague to run FF: all admin (events, tickets) plus making and s
 - **Templates:** all Claude Design posts rebuilt as 19 editable templates (commit b38a36b). Known gaps: stamp ring text (Fabric can't do text on a path), no arrow glyph, static decorations. To refresh the NUC copy: `node scripts/prepare-ff-studio.mjs --output <tmp>` then rsync into `nuc:projects/ff-studio-workspace/` (no --delete) and `docker restart ff-studio`.
 - **Postiz** moved to `https://social.waveform.co.nz` (Access app "Social (Postiz)"; `/uploads` bypass so Meta can fetch images). Backup 20261202T210848Z first. Hag queue (24 posts) and channels intact; Homebase still uses the tailnet :8443 API with its key (checked 200). Detail in the Postiz OPERATIONS.md.
 
+- **Admin Social tab** (main ae8fc8c, live): the old n8n scheduler iframe is replaced by two buttons, Open FF Studio and Open Postiz; `/social-scheduler/` is no longer deployed (404).
+
 **Waiting on Holly**
 1. Done 3 Dec: Holly set a new password with `ssh -t nuc /home/user/projects/ff-supabase/set-ff-password.sh <email>` (typed by her, never seen by agents) and signed in. Use the same script for the colleague's first password.
 2. Colleague's email: add to `ff_admins` (NUC), Vercel `FF_ADMIN_EMAILS`, both Access policies (FF team, Social team), then they set a password (admin has no sign-up; create the auth user with Holly present or send a reset — NOTE: FF's NUC auth has no SMTP yet, so reset emails won't send).
-3. FF space in Postiz: briefly set DISABLE_REGISTRATION=false, Holly registers FF's org with her own password, set it back. Then invite the colleague to that org only.
+3. Done 3 Dec: FF's Postiz org "Family Frequencies" (account hello@familyfrequencies.com, Holly's password); sign-up closed again. Invite the colleague to that org only.
 4. Meta developer settings: add `https://social.waveform.co.nz` redirect URIs, then connect FF's Instagram/Facebook to the FF org.
 5. Colleague how-to (not written yet).
 
