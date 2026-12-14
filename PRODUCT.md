@@ -47,6 +47,12 @@ The first version of the website is essentially a Daylight Disco landing page wi
 
 ---
 
+## Every event has its own identity (Holly, 14 Dec 2026)
+
+Family Frequencies is the overall brand. Each event needs its own identity under it (as Daylight Disco has): its own name treatment, colours and artwork. Refilling another event's templates with new words is not enough. Make the identity first, then the posts from it. Verdict that led here: three Stroller Strut drafts made that way looked the same as Daylight Disco.
+
+---
+
 ## Broader Event Programme (future)
 
 Family Frequencies is a container for multiple event types under one brand:
